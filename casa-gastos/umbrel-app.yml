@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.2.0"
+version: "0.3.0"
 releaseNotes: >-
-  Lançamentos de gastos e receitas nos espaços Pessoal e Casa, resumo do mês por categoria,
-  contas e categorias editáveis, convite para outra pessoa e exportação em CSV.
+  Contas recorrentes: aluguel, internet e assinaturas aparecem como previstas todo mês ou todo ano,
+  e viram gasto só quando você confirma, com o valor real. Mostra também o saldo previsto do mês.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
