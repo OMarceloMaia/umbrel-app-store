@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.6.1"
+version: "0.6.2"
 releaseNotes: >-
-  Ao apagar um lançamento que se repete, dá para tirar só aquele mês ou parar de repetir, sem voltar para os previstos.
-  Os cartões de crédito agora também ficam em Ajustes, junto das contas. O lançamento rápido ganhou a descrição.
+  O que se repete no cartão de crédito agora aparece só na fatura, sem valor duplicado e sem precisar confirmar.
+  Ao lançar no cartão, dá para escolher entre uma vez, parcelado, todo mês ou todo ano. Um botão volta para o mês atual.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
