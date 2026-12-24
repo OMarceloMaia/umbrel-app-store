@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.6.2"
+version: "0.6.3"
 releaseNotes: >-
-  O que se repete no cartão de crédito agora aparece só na fatura, sem valor duplicado e sem precisar confirmar.
-  Ao lançar no cartão, dá para escolher entre uma vez, parcelado, todo mês ou todo ano. Um botão volta para o mês atual.
+  Compras no cartão agora contam só no mês em que a fatura vence, no Resumo, nos limites e nos Lançamentos.
+  Nos Lançamentos, elas aparecem juntas, dentro da fatura.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
