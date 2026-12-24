@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.4.0"
+version: "0.5.0"
 releaseNotes: >-
-  Saldo das contas: informe uma vez quanto há em cada conta e o app acompanha daí em diante.
-  Transferências entre contas do mesmo espaço, que não contam como gasto nem receita.
+  Cartões de crédito: compras parceladas, faturas futuras, pagamento total ou parcial e assinaturas no cartão.
+  O resumo do mês pode contar pelas faturas que vencem ou pelas compras feitas.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
