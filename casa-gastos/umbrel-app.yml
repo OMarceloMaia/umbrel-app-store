@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.5.0"
+version: "0.6.0"
 releaseNotes: >-
-  Cartões de crédito: compras parceladas, faturas futuras, pagamento total ou parcial e assinaturas no cartão.
-  O resumo do mês pode contar pelas faturas que vencem ou pelas compras feitas.
+  Tela do mês nova, com gráficos animados, tema escuro e três abas: Resumo, Previstos e Lançamentos.
+  Orçamento por categoria, visão dos próximos 12 meses, busca em todos os meses e lançamento rápido.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
