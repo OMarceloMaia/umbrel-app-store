@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.7.0"
+version: "0.7.1"
 releaseNotes: >-
-  Backup: em Ajustes, gere um arquivo com todos os seus dados e restaure tudo a partir dele.
-  Antes de trocar qualquer coisa, o app mostra o que está no arquivo, e dá para desfazer.
+  O gráfico de 12 meses mostra o valor de cada mês, com o total de gastos reais e o total com a estimativa.
+  O app abre bem mais rápido a partir da segunda vez e avisa quando a conexão falha.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
