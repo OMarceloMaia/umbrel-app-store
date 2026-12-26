@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.6.3"
+version: "0.7.0"
 releaseNotes: >-
-  Compras no cartão agora contam só no mês em que a fatura vence, no Resumo, nos limites e nos Lançamentos.
-  Nos Lançamentos, elas aparecem juntas, dentro da fatura.
+  Backup: em Ajustes, gere um arquivo com todos os seus dados e restaure tudo a partir dele.
+  Antes de trocar qualquer coisa, o app mostra o que está no arquivo, e dá para desfazer.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-

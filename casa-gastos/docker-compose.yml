@@ -9,12 +9,12 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   server:
-    image: ghcr.io/omarcelomaia/gastos:0.6.3
+    image: ghcr.io/omarcelomaia/gastos:0.7.0
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
     environment:
-      APP_VERSION: "0.6.3"
+      APP_VERSION: "0.7.0"
       JAVA_OPTS: "-Xmx256m"
       SETUP_CODE: ${APP_PASSWORD}
     volumes:
