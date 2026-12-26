@@ -2,10 +2,10 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.7.1"
+version: "0.7.2"
 releaseNotes: >-
-  O gráfico de 12 meses mostra o valor de cada mês, com o total de gastos reais e o total com a estimativa.
-  O app abre bem mais rápido a partir da segunda vez e avisa quando a conexão falha.
+  O que tem data futura na conta agora fica em Contas a pagar e em Previstos até você tocar em Paguei.
+  O antigo Ainda vai sair passou a se chamar Contas a pagar.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
