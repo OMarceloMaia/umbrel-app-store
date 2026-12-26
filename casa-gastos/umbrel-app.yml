@@ -2,10 +2,9 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.7.2"
+version: "0.7.3"
 releaseNotes: >-
-  O que tem data futura na conta agora fica em Contas a pagar e em Previstos até você tocar em Paguei.
-  O antigo Ainda vai sair passou a se chamar Contas a pagar.
+  As contas a pagar e a receber agora aparecem também em Lançamentos e na busca, separadas do que já foi pago.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
