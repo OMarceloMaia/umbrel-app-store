@@ -2,9 +2,11 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.7.3"
+version: "0.8.0"
 releaseNotes: >-
-  As contas a pagar e a receber agora aparecem também em Lançamentos e na busca, separadas do que já foi pago.
+  Marque um gasto do Pessoal com a tag Casa e ele aparece também em Casa, sem mostrar a conta nem o cartão.
+  Casa agora reúne o que cada pessoa marcou, com limites próprios por categoria.
+  Uma conta que muda de valor, como a de energia, agora tem um valor previsto e o valor certo de cada mês.
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
