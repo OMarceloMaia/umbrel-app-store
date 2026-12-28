@@ -2,10 +2,17 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.8.1"
+version: "0.9.0"
 releaseNotes: >-
-  A fatura do cartão agora fica em Contas a pagar até você tocar em Paguei, e só então entra em Gastos.
-  Em Casa, as contas aparecem sem o botão Paguei. O pagamento é feito no Pessoal.
+  O Gastos agora faz uma cópia automática de tudo, todo dia às 3h. Em Ajustes, você vê as cópias e restaura qualquer uma.
+  Nos ajustes do app no Umbrel, escolha a Pasta de backup para guardar uma segunda cópia fora do Gastos.
+folderAccess:
+  - id: backup
+    name: Pasta de backup
+    note: O Gastos guarda aqui uma segunda cópia do banco, sem senha. Escolha uma pasta que só você acesse.
+    mounts:
+      - service: server
+        targetPath: /backups
 icon: https://raw.githubusercontent.com/OMarceloMaia/umbrel-app-store/main/casa-gastos/icon.svg
 tagline: Gastos pessoais e da casa
 description: >-
