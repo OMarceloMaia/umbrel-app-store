@@ -2,10 +2,11 @@ manifestVersion: 1
 id: casa-gastos
 category: finance
 name: Gastos
-version: "0.9.0"
+version: "0.10.0"
 releaseNotes: >-
-  O Gastos agora faz uma cópia automática de tudo, todo dia às 3h. Em Ajustes, você vê as cópias e restaura qualquer uma.
-  Nos ajustes do app no Umbrel, escolha a Pasta de backup para guardar uma segunda cópia fora do Gastos.
+  O Resumo agora mostra o saldo das contas em todos os meses: o de hoje, o que havia e o previsto.
+  Ao escolher uma conta em um lançamento, uma transferência ou um pagamento, você vê o saldo dela.
+  Uma conta paga adiantada ou atrasada sai do saldo no dia do pagamento e continua contando no mês do vencimento.
 folderAccess:
   - id: backup
     name: Pasta de backup
